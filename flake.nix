@@ -27,6 +27,7 @@
         foot
         waybar
         nemo
+        wayvnc
         ;
     }; # {foot = pkgs.foot, waybar = pkgs.waybar, ...} // {waybar = something, foo = bar} = {foot = pkgs.foot, waybar = something, foo = bar, ...}
 
