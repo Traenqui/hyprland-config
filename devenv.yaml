@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=https://devenv.sh/devenv.schema.json
+inputs:
+  # Gleicher Stand wie in flake.nix, damit Hyprland und seine Lua-Beschreibung zusammenpassen
+  nixpkgs:
+    url: github:nixos/nixpkgs/nixos-26.11
